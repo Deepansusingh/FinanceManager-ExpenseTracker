@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "FinanceManager",
+    "slug": "finance-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.deepansusingh.financemanager"
+    },
+    "android": {
+      "package": "com.deepansusingh.financemanager"
+    },
+    "web": {
+    },
+    "plugins": [
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to access your Face ID"
+        }
+      ]
+    ]
+  }
+}
